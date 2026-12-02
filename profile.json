@@ -1,0 +1,81 @@
+{
+  "Slot": -1,
+  "TriggerThreshold": 30,
+  "StickDeadzone": 7849,
+  "RightStickToMouse": true,
+  "RightStickSens": 12,
+  "LeftStickToMouse": false,
+  "LeftStickSens": 12,
+  "Binds": [
+    {
+      "Input": "A",
+      "Action": "Key",
+      "Code": 32
+    },
+    {
+      "Input": "B",
+      "Action": "Key",
+      "Code": 160
+    },
+    {
+      "Input": "X",
+      "Action": "Key",
+      "Code": 82
+    },
+    {
+      "Input": "Y",
+      "Action": "Key",
+      "Code": 70
+    },
+    {
+      "Input": "LB",
+      "Action": "Key",
+      "Code": 81
+    },
+    {
+      "Input": "RB",
+      "Action": "Key",
+      "Code": 69
+    },
+    {
+      "Input": "LT",
+      "Action": "MouseBtn",
+      "Code": 1
+    },
+    {
+      "Input": "RT",
+      "Action": "MouseBtn",
+      "Code": 0
+    },
+    {
+      "Input": "Start",
+      "Action": "Key",
+      "Code": 13
+    },
+    {
+      "Input": "Back",
+      "Action": "Key",
+      "Code": 27
+    },
+    {
+      "Input": "LUp",
+      "Action": "Key",
+      "Code": 87
+    },
+    {
+      "Input": "LDown",
+      "Action": "Key",
+      "Code": 83
+    },
+    {
+      "Input": "LLeft",
+      "Action": "Key",
+      "Code": 65
+    },
+    {
+      "Input": "LRight",
+      "Action": "Key",
+      "Code": 68
+    }
+  ]
+}

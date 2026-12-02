@@ -1,0 +1,20 @@
+# Build outputs
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.log
+*.bak
+
+# Published / local executables
+PadSuite*.exe
+
+# Local traces & research artifacts
+artifacts/
+diagnostics/
+
+# Legacy unused purple art
+suite/Assets/controller-purple-v1.png
+suite/Assets/controller-purple-v1.prompt.txt
