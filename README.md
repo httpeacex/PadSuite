@@ -50,7 +50,7 @@
 
 ## Тестирование
 
-По отчёту автора проекта, PadSuite тестировался в Call of Duty: Warzone с клавиатурой и мышью в режиме эмуляции геймпада при включённой внутриигровой помощи в прицеливании (aim assist).
+По отчёту автора проекта, PadSuite тестировался в Call of Duty: Warzone с клавиатурой и мышью в режиме эмуляции геймпада. Когда Warzone распознаёт виртуальный геймпад и в игре включена помощь в прицеливании (aim assist), к вводу с клавиатуры и мыши применяется встроенная помощь для геймпада.
 
 ## Установка
 
@@ -100,6 +100,6 @@ dotnet run --project tests\PadSuite.InputTests -c Release -- --replay diagnostic
 
 PadSuite is a Windows 10/11 x64 remapper for keyboard and mouse to virtual Xbox 360 input, and physical gamepad to keyboard and mouse. It supports Raw Input, configurable response curves and filters, shift layers, and reWASD preset import.
 
-The project author reports testing PadSuite in Call of Duty: Warzone with keyboard and mouse in gamepad emulation mode and in-game aim assist enabled.
+The project author reports testing PadSuite in Call of Duty: Warzone with keyboard and mouse in gamepad emulation mode. When Warzone recognizes the virtual controller and in-game aim assist is enabled, the game's controller aim assist applies to the remapped input.
 
 Download PadSuite.exe from [Releases](https://github.com/httpeacex/PadSuite/releases/latest). Install [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) and [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) if you use virtual Xbox 360 output.
