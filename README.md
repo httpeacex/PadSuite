@@ -1,15 +1,17 @@
 <div align="center">
 
-# PadSuite
+# PadSuite — KBM Aim Assist для Warzone
 
-**Двустороннее переназначение управления для Windows — геймпад ⇄ клавиатура и мышь**
+**Клавиатура и мышь с аим-ассистом геймпада в Call of Duty: Warzone**
+
+PadSuite для Windows преобразует клавиатуру и мышь (KBM / MnK) во ввод виртуального геймпада Xbox 360. Встроенный aim assist Warzone применяется, когда игра распознаёт виртуальный геймпад и помощь в прицеливании включена.
 
 [![Платформа](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-18181D?style=flat-square&logo=windows&logoColor=F43F5E)](https://github.com/httpeacex/PadSuite)
 [![Среда выполнения](https://img.shields.io/badge/.NET-8.0-18181D?style=flat-square&logo=dotnet&logoColor=F43F5E)](https://dotnet.microsoft.com/download/dotnet/8.0)
 [![Драйвер](https://img.shields.io/badge/Driver-ViGEmBus-18181D?style=flat-square&logoColor=F43F5E)](https://github.com/nefarius/ViGEmBus)
 [![Интерфейс](https://img.shields.io/badge/UI-Native%20WinForms%20GDI+-E11D48?style=flat-square)](https://github.com/httpeacex/PadSuite)
 
-Быстрое преобразование движений мыши в отклонение стика через Raw Input, виртуальный Xbox 360 через ViGEmBus, переключаемые слои, импорт профилей reWASD и нативный 3D-интерфейс WinForms.
+PadSuite поддерживает и обратное переназначение с геймпада на клавиатуру и мышь. Для настройки доступны Raw Input, переключаемые слои, импорт профилей reWASD и нативный 3D-интерфейс WinForms.
 
 **[Скачать PadSuite](https://github.com/httpeacex/PadSuite/releases/latest)** · [English summary](#english-summary)
 
@@ -98,7 +100,7 @@ dotnet run --project tests\PadSuite.InputTests -c Release -- --replay diagnostic
 
 ## English summary
 
-PadSuite is a Windows 10/11 x64 remapper for keyboard and mouse to virtual Xbox 360 input, and physical gamepad to keyboard and mouse. It supports Raw Input, configurable response curves and filters, shift layers, and reWASD preset import.
+PadSuite is a Windows 10/11 x64 keyboard and mouse (KBM / MnK) to virtual Xbox 360 remapper for controller aim assist in Warzone. It also maps a physical gamepad to keyboard and mouse and supports Raw Input, response curves, filters, shift layers, and reWASD preset import.
 
 The project author reports testing PadSuite in Call of Duty: Warzone with keyboard and mouse in gamepad emulation mode. When Warzone recognizes the virtual controller and in-game aim assist is enabled, the game's controller aim assist applies to the remapped input.
 
